@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Airlock — your agent never sees the name</title>
+<meta name="description" content="A local-first airlock between your documents and an AI agent: detect personal data, swap it for consistent pseudonyms, send the safe payload, and restore the real names on the way back. The mapping never leaves the browser.">
+<link rel="stylesheet" href="style.css">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%230e1116'/%3E%3Ccircle cx='16' cy='16' r='8' fill='none' stroke='%236ee7b7' stroke-width='2.5'/%3E%3Cpath d='M16 8v16M8 16h16' stroke='%230e1116' stroke-width='2'/%3E%3C/svg%3E">
+</head>
+<body>
+<header class="top">
+  <div class="wrap top-inner">
+    <div class="brand">
+      <span class="mark" aria-hidden="true"></span>
+      <div>
+        <div class="name">Airlock</div>
+        <div class="tagline">Your agent never sees the name. You still get it back.</div>
+      </div>
+    </div>
+    <div class="status">
+      <span class="pill ok" id="net-pill">local only · 0 network calls</span>
+      <span class="pill" id="doc-pill">no document</span>
+    </div>
+  </div>
+  <nav class="wrap tabs" aria-label="Sections">
+    <button class="tab on" data-view="doc">Document</button>
+    <button class="tab" data-view="airlock">Airlock</button>
+    <button class="tab" data-view="ret">Return path</button>
+    <button class="tab" data-view="ledger">Ledger</button>
+    <button class="tab" data-view="score">Scorecard</button>
+    <button class="tab" data-view="method">Method</button>
+  </nav>
+</header>
+
+<main class="wrap">
+  <section class="view on" id="view-doc"></section>
+  <section class="view" id="view-airlock"></section>
+  <section class="view" id="view-ret"></section>
+  <section class="view" id="view-ledger"></section>
+  <section class="view" id="view-score"></section>
+  <section class="view" id="view-method"></section>
+</main>
+
+<footer class="wrap foot">
+  <span>Airlock · GenHacks 2026 · AI, Agentic Systems &amp; Cybersecurity track</span>
+  <span><a href="https://github.com/hwj030917-dev/airlock">source</a></span>
+</footer>
+
+<script src="src/data.js"></script>
+<script src="src/core.js"></script>
+<script src="src/app.js"></script>
+</body>
+</html>
