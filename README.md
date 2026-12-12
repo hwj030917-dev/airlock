@@ -14,7 +14,7 @@ Built for [GenHacks 2026](https://genhacks-open.devpost.com/) — *AI, Agentic S
 and Dev Tools* track.
 
 - **Live demo:** https://hwj030917-dev.github.io/airlock/
-- **Demo video:** (link added after upload)
+- **Demo video:** https://youtu.be/HXhcqO_UeE8
 
 ---
 
